@@ -7,3 +7,13 @@ lab4/*.whl
 lab4/*.tar.gz
 lab4/pysocks.json
 lab4/setuptools.json
+# Lab 5: unused Stanford assignments
+/lab5/prog2_vecintrin/
+/lab5/prog3_mandelbrot_ispc/
+/lab5/prog4_sqrt/
+/lab5/prog5_saxpy/
+/lab5/prog6_kmeans/
+# Lab 5 build artifacts and generated images
+/lab5/prog1_mandelbrot_threads/*.exe
+/lab5/prog1_mandelbrot_threads/*.obj
+/lab5/prog1_mandelbrot_threads/mandelbrot-*.ppm
