@@ -17,4 +17,4 @@ lab4/setuptools.json
 /lab5/prog1_mandelbrot_threads/*.exe
 /lab5/prog1_mandelbrot_threads/*.obj
 /lab5/prog1_mandelbrot_threads/mandelbrot-*.ppm
-/lab5/README_aarch64.txt
+/lab5/README_aarch64.md
